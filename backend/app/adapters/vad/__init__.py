@@ -1,0 +1,1 @@
+"""VAD adapter package."""
